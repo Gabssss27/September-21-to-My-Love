@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Ti 💛</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #fff7c2, #ffe680);
+      color: #333;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #d4a017;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background: #ffd633;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ffcc00;
+      transform: scale(1.05);
+    }
+
+    .card {
+      display: none;
+      background: white;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      max-width: 500px;
+      margin-top: 20px;
+    }
+
+    .flowers {
+      font-size: 2rem;
+      margin: 20px 0;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 15px;
+      margin: 10px 0;
+    }
+
+    .fade-in {
+      animation: fadeIn 2s forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <h1>💛 Para Ti 💛</h1>
+  <p>Tengo algo especial que decirte...</p>
+  <button class="btn" onclick="mostrarCarta()">Haz clic aquí</button>
+
+  <div class="card" id="carta">
+    <div class="flowers">🌼🌻🌼🌻🌼</div>
+    <h2>Mi mensaje:</h2>
+    <p>Sal afuera, tengo una sorpresa para ti ✨💐</p>
+    <img src="https://i.imgur.com/eXmG4mU.jpg" alt="Flores amarillas">
+    <img src="https://i.imgur.com/hsZ8aBu.jpg" alt="Amor amarillo">
+    <div class="flowers">🌼🌻🌼🌻🌼</div>
+  </div>
+
+  <script>
+    function mostrarCarta() {
+      const carta = document.getElementById('carta');
+      carta.style.display = 'block';
+      carta.classList.add('fade-in');
+    }
+  </script>
+</body>
+</html>
